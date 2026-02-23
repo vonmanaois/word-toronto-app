@@ -1,11 +1,13 @@
+![Word Toronto Sky](public/readme-banner.svg)
+
 # Word Toronto
 
-![Word Toronto](https://img.shields.io/badge/Word%20Toronto-Church%20App-c65c2b?style=for-the-badge)
-![Next.js](https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js)
-![Supabase](https://img.shields.io/badge/Supabase-Postgres-3ecf8e?style=for-the-badge&logo=supabase)
-![PWA](https://img.shields.io/badge/PWA-Ready-1f2937?style=for-the-badge&logo=pwa)
+![Word Toronto](https://img.shields.io/badge/Word%20Toronto-Church%20App-2563eb?style=for-the-badge)
+![Next.js](https://img.shields.io/badge/Next.js-16-1d4ed8?style=for-the-badge&logo=next.js&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-Postgres-3b82f6?style=for-the-badge&logo=supabase&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-Ready-0ea5e9?style=for-the-badge&logo=pwa&logoColor=white)
 
-**Word Toronto** is a mobile-first church app for devotional plans, events, resources, and podcasts. It is designed for clear daily rhythms, simple plan tracking, and a calm, modern experience on mobile or desktop.
+**Word Toronto** is a mobile-first church app for devotional plans, events, resources, and podcasts. It is designed for clear daily rhythms, simple plan tracking, and a calm, sky-bright experience on mobile or desktop.
 
 ## Features
 - Devotional plans with daily items (devotional + scripture + prayer)
@@ -75,6 +77,9 @@ npm run lint
 - Advanced analytics for plan completion
 - Cloudinary image pipeline
 - Multi-language support
+
+## Connect
+- [Instagram](https://www.instagram.com/wordtoronto/)
 
 ---
 
