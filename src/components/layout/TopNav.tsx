@@ -37,10 +37,10 @@ export default function TopNav() {
         </nav>
         <div className="hidden items-center gap-3 md:flex">
           <Link
-            href="/admin"
+            href="/login"
             className="rounded-full border border-stroke px-4 py-2 text-xs font-semibold uppercase tracking-[0.25em] text-muted"
           >
-            Admin
+            Sign in
           </Link>
           <Link
             href="/plans"

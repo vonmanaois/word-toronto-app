@@ -1,4 +1,6 @@
+import { redirect } from "next/navigation";
 import SectionHeader from "@/components/ui/SectionHeader";
+import { createSupabaseServerClient } from "@/lib/supabase/server";
 
 const actions = [
   {
@@ -19,7 +21,16 @@ const actions = [
   },
 ];
 
-export default function AdminPage() {
+export default async function AdminPage() {
+  const supabase = createSupabaseServerClient();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+
+  if (!user) {
+    redirect("/login");
+  }
+
   return (
     <div className="flex flex-col gap-10">
       <SectionHeader
